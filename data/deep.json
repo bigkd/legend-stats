@@ -1,16 +1,16 @@
 {
-  "reset_at": "2026-12-12T05:01:21Z",
+  "reset_at": "2026-12-13T05:01:25Z",
   "reset_lag_min": 3,
-  "legend_day": "2026-12-12",
-  "reset_label": "12 dic 2026",
-  "previous_reset_date": "2026-12-11",
+  "legend_day": "2026-12-13",
+  "reset_label": "13 dic 2026",
+  "previous_reset_date": "2026-12-12",
   "trend_samples": 7,
-  "pool_size": 14185,
+  "pool_size": 14186,
   "ranked_now": 2000,
   "quality": {
-    "recon200": 5304,
-    "oficial200": 5373,
-    "diff": -69
+    "recon200": 5317,
+    "oficial200": 5317,
+    "diff": 0
   },
   "deep_ranks": [
     1,
@@ -31,87 +31,87 @@
   "cutoffs": [
     {
       "rank": 1,
-      "reset": 5791,
-      "delta": 48,
-      "pred": 5842
+      "reset": 5851,
+      "delta": 60,
+      "pred": 5902
     },
     {
       "rank": 10,
-      "reset": 5614,
-      "delta": 20,
-      "pred": 5651
+      "reset": 5640,
+      "delta": 26,
+      "pred": 5668
     },
     {
       "rank": 25,
-      "reset": 5476,
-      "delta": 12,
-      "pred": 5503
+      "reset": 5499,
+      "delta": 23,
+      "pred": 5522
     },
     {
       "rank": 50,
-      "reset": 5410,
-      "delta": 24,
-      "pred": 5429
+      "reset": 5415,
+      "delta": 5,
+      "pred": 5432
     },
     {
       "rank": 100,
-      "reset": 5345,
-      "delta": 9,
-      "pred": 5362
+      "reset": 5366,
+      "delta": 21,
+      "pred": 5383
     },
     {
       "rank": 150,
-      "reset": 5325,
-      "delta": 16,
-      "pred": 5342
+      "reset": 5340,
+      "delta": 15,
+      "pred": 5356
     },
     {
       "rank": 200,
-      "reset": 5304,
-      "delta": 14,
-      "pred": 5318
+      "reset": 5317,
+      "delta": 13,
+      "pred": 5330
     },
     {
       "rank": 350,
-      "reset": 5267,
-      "delta": 14,
-      "pred": 5280
+      "reset": 5277,
+      "delta": 10,
+      "pred": 5289
     },
     {
       "rank": 500,
-      "reset": 5239,
-      "delta": 8,
-      "pred": 5250
+      "reset": 5250,
+      "delta": 11,
+      "pred": 5261
     },
     {
       "rank": 750,
-      "reset": 5208,
+      "reset": 5218,
       "delta": 10,
-      "pred": 5218
+      "pred": 5228
     },
     {
       "rank": 1000,
-      "reset": 5186,
-      "delta": 9,
-      "pred": 5195
+      "reset": 5194,
+      "delta": 8,
+      "pred": 5203
     },
     {
       "rank": 1250,
-      "reset": 5169,
-      "delta": 9,
-      "pred": 5178
+      "reset": 5175,
+      "delta": 6,
+      "pred": 5184
     },
     {
       "rank": 1500,
-      "reset": 5153,
-      "delta": 8,
-      "pred": 5161
+      "reset": 5159,
+      "delta": 6,
+      "pred": 5167
     },
     {
       "rank": 2000,
-      "reset": 5128,
-      "delta": 7,
-      "pred": 5135
+      "reset": 5133,
+      "delta": 5,
+      "pred": 5139
     }
   ]
 }
