@@ -1,10 +1,10 @@
 {
-  "current_at": "2026-12-28T02:54:39Z",
-  "reset_at": "2026-12-27T04:59:30Z",
-  "legend_day": "2026-12-27",
-  "reset_label": "27 dic 2026",
+  "current_at": "2026-12-28T04:59:30Z",
+  "reset_at": "2026-12-28T04:59:30Z",
+  "legend_day": "2026-12-28",
+  "reset_label": "28 dic 2026",
   "reset_lag_min": 2,
-  "previous_reset_date": "2026-12-26",
+  "previous_reset_date": "2026-12-27",
   "trend_samples": 7,
   "target_ranks": [
     1,
@@ -34,134 +34,134 @@
     {
       "rank": 1,
       "current": 6482,
-      "reset": 6450,
-      "delta": 42
+      "reset": 6482,
+      "delta": 32
     },
     {
       "rank": 5,
-      "current": 6178,
-      "reset": 6266,
-      "delta": 51
+      "current": 6313,
+      "reset": 6313,
+      "delta": 47
     },
     {
       "rank": 10,
-      "current": 6005,
-      "reset": 6072,
-      "delta": 40
+      "current": 6073,
+      "reset": 6073,
+      "delta": 1
     },
     {
       "rank": 20,
-      "current": 5853,
-      "reset": 5794,
-      "delta": 14
+      "current": 5802,
+      "reset": 5802,
+      "delta": 8
     },
     {
       "rank": 30,
-      "current": 5765,
-      "reset": 5728,
-      "delta": 11
+      "current": 5754,
+      "reset": 5754,
+      "delta": 26
     },
     {
       "rank": 40,
-      "current": 5720,
-      "reset": 5698,
-      "delta": 18
+      "current": 5700,
+      "reset": 5700,
+      "delta": 2
     },
     {
       "rank": 50,
-      "current": 5685,
-      "reset": 5658,
-      "delta": 3
+      "current": 5680,
+      "reset": 5680,
+      "delta": 22
     },
     {
       "rank": 60,
-      "current": 5654,
-      "reset": 5631,
-      "delta": 18
+      "current": 5636,
+      "reset": 5636,
+      "delta": 5
     },
     {
       "rank": 70,
-      "current": 5622,
-      "reset": 5614,
-      "delta": 16
+      "current": 5616,
+      "reset": 5616,
+      "delta": 2
     },
     {
       "rank": 80,
       "current": 5602,
-      "reset": 5601,
-      "delta": 19
+      "reset": 5602,
+      "delta": 1
     },
     {
       "rank": 90,
-      "current": 5581,
-      "reset": 5569,
-      "delta": 6
-    },
-    {
-      "rank": 100,
-      "current": 5567,
-      "reset": 5548,
-      "delta": 6
-    },
-    {
-      "rank": 110,
-      "current": 5545,
-      "reset": 5526,
-      "delta": 8
-    },
-    {
-      "rank": 120,
-      "current": 5525,
-      "reset": 5509,
-      "delta": 4
-    },
-    {
-      "rank": 130,
-      "current": 5517,
-      "reset": 5502,
-      "delta": 9
-    },
-    {
-      "rank": 140,
-      "current": 5508,
-      "reset": 5491,
-      "delta": 9
-    },
-    {
-      "rank": 150,
-      "current": 5504,
-      "reset": 5486,
+      "current": 5580,
+      "reset": 5580,
       "delta": 11
     },
     {
+      "rank": 100,
+      "current": 5562,
+      "reset": 5562,
+      "delta": 14
+    },
+    {
+      "rank": 110,
+      "current": 5535,
+      "reset": 5535,
+      "delta": 9
+    },
+    {
+      "rank": 120,
+      "current": 5519,
+      "reset": 5519,
+      "delta": 10
+    },
+    {
+      "rank": 130,
+      "current": 5505,
+      "reset": 5505,
+      "delta": 3
+    },
+    {
+      "rank": 140,
+      "current": 5499,
+      "reset": 5499,
+      "delta": 8
+    },
+    {
+      "rank": 150,
+      "current": 5490,
+      "reset": 5490,
+      "delta": 4
+    },
+    {
       "rank": 160,
-      "current": 5498,
+      "current": 5484,
+      "reset": 5484,
+      "delta": 5
+    },
+    {
+      "rank": 170,
+      "current": 5479,
       "reset": 5479,
       "delta": 9
     },
     {
-      "rank": 170,
-      "current": 5492,
-      "reset": 5470,
-      "delta": 5
-    },
-    {
       "rank": 180,
-      "current": 5489,
-      "reset": 5463,
-      "delta": 7
+      "current": 5475,
+      "reset": 5475,
+      "delta": 12
     },
     {
       "rank": 190,
-      "current": 5479,
-      "reset": 5460,
-      "delta": 10
+      "current": 5469,
+      "reset": 5469,
+      "delta": 9
     },
     {
       "rank": 200,
-      "current": 5477,
-      "reset": 5456,
-      "delta": 12
+      "current": 5465,
+      "reset": 5465,
+      "delta": 9
     }
   ],
   "top200": [
@@ -179,470 +179,470 @@
     },
     {
       "rank": 3,
-      "name": "D.Z✨Sunmi",
-      "tag": "#GUGUPQLVQ",
-      "trophies": 6424
+      "name": "ZOOS STARs",
+      "tag": "#V9P9LCLP",
+      "trophies": 6419
     },
     {
       "rank": 4,
-      "name": "STARs⭐️MAD★☆★☆★",
-      "tag": "#90P22YQU",
-      "trophies": 6202
+      "name": "D.Z✨Sunmi",
+      "tag": "#GUGUPQLVQ",
+      "trophies": 6353
     },
     {
       "rank": 5,
+      "name": "STARs⭐️MAD☆★☆★",
+      "tag": "#L20VVGLPQ",
+      "trophies": 6313
+    },
+    {
+      "rank": 6,
+      "name": "STARs⭐️MAD☆★☆",
+      "tag": "#2RRPUCJRC",
+      "trophies": 6293
+    },
+    {
+      "rank": 7,
+      "name": "STARs⭐️MAD★☆★☆★",
+      "tag": "#90P22YQU",
+      "trophies": 6282
+    },
+    {
+      "rank": 8,
       "name": "ZOOS Yatta",
       "tag": "#PPVYC88R",
       "trophies": 6178
     },
     {
-      "rank": 6,
-      "name": "ZOOS STARs",
-      "tag": "#V9P9LCLP",
-      "trophies": 6165
-    },
-    {
-      "rank": 7,
+      "rank": 9,
       "name": "Angela™️®️",
       "tag": "#YV9PYY8C",
       "trophies": 6146
     },
     {
-      "rank": 8,
+      "rank": 10,
       "name": "Yatta❤️Rula",
       "tag": "#9PP22RQPJ",
       "trophies": 6073
     },
     {
-      "rank": 9,
+      "rank": 11,
+      "name": "Mouth Breather",
+      "tag": "#QUCRRQJPJ",
+      "trophies": 6069
+    },
+    {
+      "rank": 12,
       "name": "T-Years✨Y.",
       "tag": "#2ULLPJJG2",
       "trophies": 6057
     },
     {
-      "rank": 10,
-      "name": "STARs⭐️MAD☆★☆★",
-      "tag": "#L20VVGLPQ",
-      "trophies": 6005
-    },
-    {
-      "rank": 11,
-      "name": "STARs⭐️MAD☆★☆",
-      "tag": "#2RRPUCJRC",
-      "trophies": 5993
-    },
-    {
-      "rank": 12,
-      "name": "Mouth Breather",
-      "tag": "#QUCRRQJPJ",
-      "trophies": 5992
-    },
-    {
       "rank": 13,
       "name": "Berna⚡S.Soltan",
       "tag": "#C8CR80CQ",
-      "trophies": 5981
+      "trophies": 5912
     },
     {
       "rank": 14,
-      "name": "Bernaul NTC",
-      "tag": "#9U2VU0L2",
-      "trophies": 5909
-    },
-    {
-      "rank": 15,
       "name": "Hang Tuah",
       "tag": "#JR808892",
       "trophies": 5899
     },
     {
+      "rank": 15,
+      "name": "Bernaul NTC",
+      "tag": "#9U2VU0L2",
+      "trophies": 5894
+    },
+    {
       "rank": 16,
-      "name": "Lattenschuss",
-      "tag": "#UQJLU0RL",
-      "trophies": 5896
+      "name": "BP Lattenschuss",
+      "tag": "#UJ9299LR",
+      "trophies": 5846
     },
     {
       "rank": 17,
       "name": "TD Pmad",
       "tag": "#RQ28QCYL",
-      "trophies": 5885
+      "trophies": 5845
     },
     {
       "rank": 18,
-      "name": "BP Lattenschuss",
-      "tag": "#UJ9299LR",
-      "trophies": 5877
+      "name": "Lattenschuss",
+      "tag": "#UQJLU0RL",
+      "trophies": 5826
     },
     {
       "rank": 19,
       "name": "iTzu",
       "tag": "#92GJJ99L",
-      "trophies": 5863
+      "trophies": 5805
     },
     {
       "rank": 20,
-      "name": "CB7 Warman",
-      "tag": "#P2900VULL",
-      "trophies": 5853
-    },
-    {
-      "rank": 21,
-      "name": "XiYou",
-      "tag": "#GCJ2UJ0RY",
-      "trophies": 5831
-    },
-    {
-      "rank": 22,
       "name": "柒✨PAIN メ",
       "tag": "#9U8PJP8PP",
       "trophies": 5802
     },
     {
-      "rank": 23,
+      "rank": 21,
+      "name": "CB7 Warman",
+      "tag": "#P2900VULL",
+      "trophies": 5799
+    },
+    {
+      "rank": 22,
       "name": "江上✨夢想",
       "tag": "#LY0UPG08",
       "trophies": 5799
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "BNDZ hiroya",
       "tag": "#9JG8UVL0",
       "trophies": 5792
     },
     {
-      "rank": 25,
-      "name": "ジコったー",
-      "tag": "#L8LYRYV0L",
-      "trophies": 5788
+      "rank": 24,
+      "name": "XiYou",
+      "tag": "#GCJ2UJ0RY",
+      "trophies": 5791
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "CE Kai",
       "tag": "#8GRV0PGGP",
       "trophies": 5781
     },
     {
-      "rank": 27,
-      "name": "Ar✨Sunmi",
-      "tag": "#2JC9YVPPR",
-      "trophies": 5781
-    },
-    {
-      "rank": 28,
+      "rank": 26,
       "name": "hiroya",
       "tag": "#Q22VV0LC",
       "trophies": 5774
     },
     {
-      "rank": 29,
+      "rank": 27,
       "name": "见识见识x",
       "tag": "#Y00Y9029",
       "trophies": 5768
     },
     {
-      "rank": 30,
-      "name": "ZOOS GAKU",
-      "tag": "#PPCRRR0",
-      "trophies": 5765
-    },
-    {
-      "rank": 31,
+      "rank": 28,
       "name": "Lattenschusss",
       "tag": "#PQ2YUVCG",
       "trophies": 5760
     },
     {
-      "rank": 32,
+      "rank": 29,
       "name": "✨Carrie✨",
       "tag": "#2RY89CPRJ",
       "trophies": 5757
     },
     {
-      "rank": 33,
+      "rank": 30,
+      "name": "Ar✨Sunmi",
+      "tag": "#2JC9YVPPR",
+      "trophies": 5754
+    },
+    {
+      "rank": 31,
       "name": "CELINHO 2.0",
       "tag": "#28Q8CQLQQ",
       "trophies": 5752
     },
     {
-      "rank": 34,
-      "name": "hiroya⭐️",
-      "tag": "#LYYGYQYLU",
-      "trophies": 5740
+      "rank": 32,
+      "name": "ジコったー",
+      "tag": "#L8LYRYV0L",
+      "trophies": 5748
     },
     {
-      "rank": 35,
+      "rank": 33,
       "name": "Hang Lekir",
       "tag": "#80GQRCGLL",
       "trophies": 5739
     },
     {
-      "rank": 36,
+      "rank": 34,
       "name": "Bob Lee Swagger",
       "tag": "#2PLPL809R",
       "trophies": 5736
     },
     {
-      "rank": 37,
-      "name": "៚L.2.P៚ Leap",
-      "tag": "#2Y2R2GL9Q",
-      "trophies": 5734
-    },
-    {
-      "rank": 38,
+      "rank": 35,
       "name": "iTzo",
       "tag": "#CY8UL0R9",
       "trophies": 5729
     },
     {
-      "rank": 39,
+      "rank": 36,
       "name": "ZKIN",
       "tag": "#GY9Q8RJ0",
       "trophies": 5723
     },
     {
-      "rank": 40,
-      "name": "江上✨小凡",
-      "tag": "#20QG0QLVQ",
-      "trophies": 5720
+      "rank": 37,
+      "name": "RNG ERIK",
+      "tag": "#9J98UYP89",
+      "trophies": 5709
     },
     {
-      "rank": 41,
-      "name": "Hang Jeb∆t",
-      "tag": "#2Q9JL9Q99",
-      "trophies": 5714
-    },
-    {
-      "rank": 42,
-      "name": "本土❤️呜呜",
-      "tag": "#8QYR2LJRC",
-      "trophies": 5708
-    },
-    {
-      "rank": 43,
+      "rank": 38,
       "name": "男叶",
       "tag": "#QQYL9YYQQ",
       "trophies": 5707
     },
     {
-      "rank": 44,
+      "rank": 39,
       "name": "VCL.J❤️G⭐️⭐️♾️",
       "tag": "#YU98CUU8",
       "trophies": 5701
     },
     {
-      "rank": 45,
+      "rank": 40,
+      "name": "hiroya⭐️",
+      "tag": "#LYYGYQYLU",
+      "trophies": 5700
+    },
+    {
+      "rank": 41,
       "name": "St̶r̶o̶ng►_◄MAD",
       "tag": "#YYJ2JCGV2",
       "trophies": 5699
     },
     {
-      "rank": 46,
+      "rank": 42,
+      "name": "ZOOS GAKU",
+      "tag": "#PPCRRR0",
+      "trophies": 5698
+    },
+    {
+      "rank": 43,
       "name": "Gh⭕️st",
       "tag": "#9G82P220",
       "trophies": 5698
     },
     {
-      "rank": 47,
+      "rank": 44,
       "name": "✨轻烟缭梦月无声",
       "tag": "#GG0LRQYG2",
       "trophies": 5695
     },
     {
-      "rank": 48,
+      "rank": 45,
+      "name": "AC DANI",
+      "tag": "#8PL8Y88VQ",
+      "trophies": 5695
+    },
+    {
+      "rank": 46,
       "name": "McAngel天使❤️",
       "tag": "#Y82GLQ990",
       "trophies": 5694
     },
     {
-      "rank": 49,
-      "name": "eVe Marc",
-      "tag": "#9QJ02PYY",
-      "trophies": 5690
+      "rank": 47,
+      "name": "៚L.2.P៚ Leap",
+      "tag": "#2Y2R2GL9Q",
+      "trophies": 5694
     },
     {
-      "rank": 50,
+      "rank": 48,
       "name": "김굽다불낸놈 goop",
       "tag": "#LPGYUG92P",
       "trophies": 5685
     },
     {
-      "rank": 51,
-      "name": "Frosty✨FC",
-      "tag": "#YVRLRUJYJ",
-      "trophies": 5679
+      "rank": 49,
+      "name": "sus amogus 727",
+      "tag": "#QCRJ02298",
+      "trophies": 5684
     },
     {
-      "rank": 52,
+      "rank": 50,
+      "name": "江上✨小凡",
+      "tag": "#20QG0QLVQ",
+      "trophies": 5680
+    },
+    {
+      "rank": 51,
       "name": "Reze",
       "tag": "#2V0PRRRPJ",
       "trophies": 5675
     },
     {
-      "rank": 53,
+      "rank": 52,
       "name": "ZOOS Ryuta",
       "tag": "#2L900RGVC",
       "trophies": 5671
     },
     {
-      "rank": 54,
-      "name": "T-Years✨XXoo.",
-      "tag": "#2GQRLCJG9",
-      "trophies": 5669
-    },
-    {
-      "rank": 55,
+      "rank": 53,
       "name": "sine",
       "tag": "#828CCC20L",
       "trophies": 5668
     },
     {
-      "rank": 56,
-      "name": "柒♠️naff",
-      "tag": "#JQUYG9C2",
-      "trophies": 5663
+      "rank": 54,
+      "name": "Jeby",
+      "tag": "#YQ0VV0VQ",
+      "trophies": 5664
     },
     {
-      "rank": 57,
-      "name": "✨HN❤️Dr.Tuấn❤️✨",
-      "tag": "#RU2JUPGQ",
-      "trophies": 5662
-    },
-    {
-      "rank": 58,
-      "name": "BIYS",
-      "tag": "#QPGP88020",
-      "trophies": 5656
-    },
-    {
-      "rank": 59,
-      "name": "“Wolfi”",
-      "tag": "#9LPVL2ULL",
-      "trophies": 5655
-    },
-    {
-      "rank": 60,
+      "rank": 55,
       "name": "GAKU♦️Rula",
       "tag": "#9U9V80U2",
       "trophies": 5654
     },
     {
-      "rank": 61,
+      "rank": 56,
       "name": "Chevron",
       "tag": "#GQLY99LQ",
       "trophies": 5653
     },
     {
-      "rank": 62,
-      "name": "Roky",
-      "tag": "#YU8P9PRL",
-      "trophies": 5642
+      "rank": 57,
+      "name": "STRONG ⚡ MAD",
+      "tag": "#9CLL2GV8V",
+      "trophies": 5652
     },
     {
-      "rank": 63,
+      "rank": 58,
       "name": "2L4S DIRT",
       "tag": "#C2RQVUC0",
       "trophies": 5642
     },
     {
-      "rank": 64,
-      "name": "Y-R 878",
-      "tag": "#PQVGUP0V8",
-      "trophies": 5642
-    },
-    {
-      "rank": 65,
-      "name": "ᵂᵀ│Mirel 修羅",
-      "tag": "#8YQULLC8G",
+      "rank": 59,
+      "name": "本土❤️呜呜",
+      "tag": "#8QYR2LJRC",
       "trophies": 5638
     },
     {
-      "rank": 66,
+      "rank": 60,
+      "name": "Kayacı",
+      "tag": "#YYPU822V",
+      "trophies": 5636
+    },
+    {
+      "rank": 61,
+      "name": "Hang Jeb∆t",
+      "tag": "#2Q9JL9Q99",
+      "trophies": 5634
+    },
+    {
+      "rank": 62,
       "name": "iTzi",
       "tag": "#RCUGPJPC",
       "trophies": 5632
     },
     {
-      "rank": 67,
-      "name": "柒 • Snowfall",
-      "tag": "#LV0PQVCP",
-      "trophies": 5631
+      "rank": 63,
+      "name": "T-Years✨XXoo.",
+      "tag": "#2GQRLCJG9",
+      "trophies": 5629
     },
     {
-      "rank": 68,
-      "name": "MG Leap",
-      "tag": "#288UYQ8GY",
-      "trophies": 5630
-    },
-    {
-      "rank": 69,
+      "rank": 64,
       "name": "Hang Kasturi",
       "tag": "#9JLYJ2QV0",
       "trophies": 5629
     },
     {
-      "rank": 70,
+      "rank": 65,
+      "name": "✨HN❤️Dr.Tuấn❤️✨",
+      "tag": "#RU2JUPGQ",
+      "trophies": 5622
+    },
+    {
+      "rank": 66,
       "name": "江上✨听曲落冬时",
       "tag": "#8C8C98GUU",
       "trophies": 5622
     },
     {
-      "rank": 71,
+      "rank": 67,
+      "name": "eVe Marc",
+      "tag": "#9QJ02PYY",
+      "trophies": 5621
+    },
+    {
+      "rank": 68,
       "name": "Dr.Derpy",
       "tag": "#29RY0QCJR",
       "trophies": 5619
     },
     {
-      "rank": 72,
+      "rank": 69,
       "name": "BB✨ Lynn",
       "tag": "#QP9JY9LGY",
       "trophies": 5617
     },
     {
-      "rank": 73,
+      "rank": 70,
+      "name": "BIYS",
+      "tag": "#QPGP88020",
+      "trophies": 5616
+    },
+    {
+      "rank": 71,
+      "name": "“Wolfi”",
+      "tag": "#9LPVL2ULL",
+      "trophies": 5615
+    },
+    {
+      "rank": 72,
       "name": "Applesauce",
       "tag": "#L9V88PL2J",
       "trophies": 5615
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "LVL♦️X-ICONIC♠️",
       "tag": "#2VQPGR2V0",
       "trophies": 5613
     },
     {
-      "rank": 75,
+      "rank": 74,
       "name": "SuperHua",
       "tag": "#80YQJ0RQQ",
       "trophies": 5612
     },
     {
-      "rank": 76,
-      "name": "GAKU♥️Rula",
-      "tag": "#GYQ9CPRP",
-      "trophies": 5611
-    },
-    {
-      "rank": 77,
-      "name": "EinStonius",
-      "tag": "#QYRV9Q2G",
-      "trophies": 5610
-    },
-    {
-      "rank": 78,
+      "rank": 75,
       "name": "Tompel",
       "tag": "#2VPC2QR90",
       "trophies": 5610
     },
     {
-      "rank": 79,
+      "rank": 76,
+      "name": "EinStonius",
+      "tag": "#QYRV9Q2G",
+      "trophies": 5610
+    },
+    {
+      "rank": 77,
       "name": "CE Zkin",
       "tag": "#8L8G2VV8",
       "trophies": 5607
     },
     {
+      "rank": 78,
+      "name": "VAE Max",
+      "tag": "#PJRUY20R9",
+      "trophies": 5604
+    },
+    {
+      "rank": 79,
+      "name": "Amoo",
+      "tag": "#Y8RLVRJR",
+      "trophies": 5603
+    },
+    {
       "rank": 80,
-      "name": "QWASMI",
-      "tag": "#YR90QJ2R8",
+      "name": "Roky",
+      "tag": "#YU8P9PRL",
       "trophies": 5602
     },
     {
@@ -653,141 +653,141 @@
     },
     {
       "rank": 82,
-      "name": "NAOKI",
-      "tag": "#2VP2YY9CL",
-      "trophies": 5598
+      "name": "Frosty✨FC",
+      "tag": "#YVRLRUJYJ",
+      "trophies": 5599
     },
     {
       "rank": 83,
+      "name": "I Am™⚡️Igor",
+      "tag": "#Q9Y88UCJ",
+      "trophies": 5598
+    },
+    {
+      "rank": 84,
       "name": "Shiaki‼️",
       "tag": "#92092LRV9",
       "trophies": 5594
     },
     {
-      "rank": 84,
+      "rank": 85,
+      "name": "柒♠️naff",
+      "tag": "#JQUYG9C2",
+      "trophies": 5593
+    },
+    {
+      "rank": 86,
       "name": "hiroya‼︎",
       "tag": "#2GPQCR8G8",
       "trophies": 5593
     },
     {
-      "rank": 85,
-      "name": "Prodigi",
-      "tag": "#RPYP0QUC",
-      "trophies": 5590
-    },
-    {
-      "rank": 86,
+      "rank": 87,
       "name": "FS_apomaru1919",
       "tag": "#Y9JGQJGYR",
       "trophies": 5589
     },
     {
-      "rank": 87,
-      "name": "THS⭐️ OPTIMIZE",
-      "tag": "#R289Y9QC",
-      "trophies": 5588
-    },
-    {
       "rank": 88,
-      "name": "GOD’S⚡️BigKD",
-      "tag": "#QY2YYRJV",
-      "trophies": 5586
-    },
-    {
-      "rank": 89,
-      "name": "∆leX",
-      "tag": "#P9RPY9PY",
-      "trophies": 5585
-    },
-    {
-      "rank": 90,
       "name": "LORD⚜️الساحر",
       "tag": "#28V8U92RC",
       "trophies": 5581
     },
     {
-      "rank": 91,
+      "rank": 89,
       "name": "SST DinOmiKs",
       "tag": "#YRJ2GGVL",
       "trophies": 5581
     },
     {
-      "rank": 92,
-      "name": "Nès4X",
-      "tag": "#2GJ0Y0PQ",
-      "trophies": 5576
+      "rank": 90,
+      "name": "GAKU♥️Rula",
+      "tag": "#GYQ9CPRP",
+      "trophies": 5580
     },
     {
-      "rank": 93,
-      "name": "AC DANI",
-      "tag": "#8PL8Y88VQ",
-      "trophies": 5575
-    },
-    {
-      "rank": 94,
+      "rank": 91,
       "name": "Alchemist",
       "tag": "#L02Y888C",
       "trophies": 5575
     },
     {
-      "rank": 95,
-      "name": "Jeby",
-      "tag": "#YQ0VV0VQ",
-      "trophies": 5574
+      "rank": 92,
+      "name": "NAOKI",
+      "tag": "#2VP2YY9CL",
+      "trophies": 5575
     },
     {
-      "rank": 96,
-      "name": "sus amogus 727",
-      "tag": "#QCRJ02298",
-      "trophies": 5573
-    },
-    {
-      "rank": 97,
+      "rank": 93,
       "name": "메롱하다",
       "tag": "#VCUQQUVR",
       "trophies": 5573
     },
     {
-      "rank": 98,
-      "name": "DSM♦️SYD",
-      "tag": "#20JJ9CCQJ",
-      "trophies": 5571
+      "rank": 94,
+      "name": "DSM♦️DANI¹",
+      "tag": "#L8CVVQJ0",
+      "trophies": 5572
     },
     {
-      "rank": 99,
+      "rank": 95,
       "name": "PPPPP",
       "tag": "#UJJ2UPPU",
       "trophies": 5569
     },
     {
-      "rank": 100,
+      "rank": 96,
+      "name": "ᵂᵀ│Mirel 修羅",
+      "tag": "#8YQULLC8G",
+      "trophies": 5567
+    },
+    {
+      "rank": 97,
       "name": "クラッシュプレイヤー",
       "tag": "#2VJJ2829Y",
       "trophies": 5567
     },
     {
-      "rank": 101,
-      "name": "CS Name",
-      "tag": "#QJRPQVRUP",
-      "trophies": 5565
-    },
-    {
-      "rank": 102,
+      "rank": 98,
       "name": "柒✨RODRIGUES™",
       "tag": "#20RRJPVR0",
       "trophies": 5563
     },
     {
-      "rank": 103,
-      "name": "GAKU♣️Rula",
-      "tag": "#2QQVPPLUV",
-      "trophies": 5563
+      "rank": 99,
+      "name": "QWASMI",
+      "tag": "#YR90QJ2R8",
+      "trophies": 5562
     },
     {
-      "rank": 104,
+      "rank": 100,
+      "name": "Y-R 878",
+      "tag": "#PQVGUP0V8",
+      "trophies": 5562
+    },
+    {
+      "rank": 101,
       "name": "Black Swan",
       "tag": "#YR99R09JQ",
       "trophies": 5561
+    },
+    {
+      "rank": 102,
+      "name": "柒 • Snowfall",
+      "tag": "#LV0PQVCP",
+      "trophies": 5559
+    },
+    {
+      "rank": 103,
+      "name": "GOD’S⚡️BigKD",
+      "tag": "#QY2YYRJV",
+      "trophies": 5556
+    },
+    {
+      "rank": 104,
+      "name": "★☆Dirtchirps♡아현",
+      "tag": "#LYJCJY98Y",
+      "trophies": 5553
     },
     {
       "rank": 105,
@@ -797,1429 +797,627 @@
     },
     {
       "rank": 106,
-      "name": "옌느",
-      "tag": "#LR9G8CGVL",
+      "name": "Prodigi",
+      "tag": "#RPYP0QUC",
       "trophies": 5550
     },
     {
       "rank": 107,
-      "name": "safoku",
-      "tag": "#LY2JCPQU",
-      "trophies": 5547
+      "name": "MG Leap",
+      "tag": "#288UYQ8GY",
+      "trophies": 5550
     },
     {
       "rank": 108,
-      "name": "Няшный Сквизз",
-      "tag": "#PYPQ90RCY",
-      "trophies": 5547
-    },
-    {
-      "rank": 109,
       "name": "真寻",
       "tag": "#G0JCRJQ0R",
       "trophies": 5545
     },
     {
-      "rank": 110,
-      "name": "抖音部落冲突柚子皮",
-      "tag": "#LJU0QC9JJ",
-      "trophies": 5545
-    },
-    {
-      "rank": 111,
+      "rank": 109,
       "name": "LUKE SKYWALKER",
       "tag": "#LC02PVVPR",
       "trophies": 5544
     },
     {
-      "rank": 112,
-      "name": "Aquiles NTJ",
-      "tag": "#LLC02CULL",
-      "trophies": 5543
-    },
-    {
-      "rank": 113,
-      "name": "Huệ Tánh",
-      "tag": "#QV9QCQ92",
-      "trophies": 5543
-    },
-    {
-      "rank": 114,
-      "name": "Nian",
-      "tag": "#20R8QCGCP",
-      "trophies": 5540
-    },
-    {
-      "rank": 115,
+      "rank": 110,
       "name": "yoav",
       "tag": "#8JLYC9VG",
       "trophies": 5535
     },
     {
-      "rank": 116,
-      "name": "Иовоdy",
-      "tag": "#2PQPY02VV",
-      "trophies": 5534
+      "rank": 111,
+      "name": "DSM♦️SYD",
+      "tag": "#20JJ9CCQJ",
+      "trophies": 5531
     },
     {
-      "rank": 117,
-      "name": "Name",
-      "tag": "#Q9V9LLLQP",
-      "trophies": 5534
-    },
-    {
-      "rank": 118,
+      "rank": 112,
       "name": "CELINHO",
       "tag": "#2PQJGLGV",
       "trophies": 5528
     },
     {
-      "rank": 119,
-      "name": "Tigraz",
-      "tag": "#QP9CUVGRC",
+      "rank": 113,
+      "name": "CS Name",
+      "tag": "#QJRPQVRUP",
       "trophies": 5525
     },
     {
-      "rank": 120,
+      "rank": 114,
       "name": "星空",
       "tag": "#2LPC9PGP0",
       "trophies": 5525
     },
     {
-      "rank": 121,
-      "name": "경.KULTIGIN",
-      "tag": "#YJLQUJGYC",
-      "trophies": 5523
-    },
-    {
-      "rank": 122,
-      "name": "Beige",
-      "tag": "#PGLYLU82",
-      "trophies": 5522
-    },
-    {
-      "rank": 123,
+      "rank": 115,
       "name": "Ash",
       "tag": "#GC2URGQ9L",
       "trophies": 5522
     },
     {
-      "rank": 124,
+      "rank": 116,
       "name": "Tim",
       "tag": "#GQVP2YLR8",
       "trophies": 5521
     },
     {
-      "rank": 125,
-      "name": "Vô Tình❄️MAD",
-      "tag": "#YRLLR0L9",
-      "trophies": 5521
-    },
-    {
-      "rank": 126,
-      "name": "메롱해요",
-      "tag": "#22GYJRR8U",
-      "trophies": 5520
-    },
-    {
-      "rank": 127,
+      "rank": 117,
       "name": "v Energyzed",
       "tag": "#RCUJR0PJ",
       "trophies": 5520
     },
     {
-      "rank": 128,
-      "name": "Ichsanantu",
-      "tag": "#QU9VCGYY",
+      "rank": 118,
+      "name": "메롱해요",
+      "tag": "#22GYJRR8U",
       "trophies": 5520
     },
     {
-      "rank": 129,
+      "rank": 119,
+      "name": "THS⭐️ OPTIMIZE",
+      "tag": "#R289Y9QC",
+      "trophies": 5520
+    },
+    {
+      "rank": 120,
+      "name": "옌느",
+      "tag": "#LR9G8CGVL",
+      "trophies": 5519
+    },
+    {
+      "rank": 121,
+      "name": "safoku",
+      "tag": "#LY2JCPQU",
+      "trophies": 5519
+    },
+    {
+      "rank": 122,
       "name": "♠️JΩKЕЯ♣️",
       "tag": "#PJLJGQJ8",
       "trophies": 5518
     },
     {
-      "rank": 130,
+      "rank": 123,
       "name": "KH ⚔️ SONIC",
       "tag": "#LUGGUCVG",
       "trophies": 5517
     },
     {
-      "rank": 131,
+      "rank": 124,
       "name": "☆✯✮Volkan✮✯☆",
       "tag": "#PQ2QU09YU",
       "trophies": 5516
     },
     {
-      "rank": 132,
-      "name": "Alex",
-      "tag": "#98CCG9RLU",
-      "trophies": 5514
+      "rank": 125,
+      "name": "STRONG ツ ⭐MAD",
+      "tag": "#LGLCV8J2U",
+      "trophies": 5516
     },
     {
-      "rank": 133,
-      "name": "Dêmóñs™ Äshù⚔️",
-      "tag": "#9QVJG8PUV",
-      "trophies": 5512
+      "rank": 126,
+      "name": "DSM♦️DANI³",
+      "tag": "#PPQ8JY8",
+      "trophies": 5515
     },
     {
-      "rank": 134,
-      "name": "Youzi Pi",
-      "tag": "#Q9U8GL9CV",
-      "trophies": 5510
-    },
-    {
-      "rank": 135,
-      "name": "GOD’S⚡️Gucci",
-      "tag": "#2RYR22UJ8",
-      "trophies": 5509
-    },
-    {
-      "rank": 136,
-      "name": "✨Ren❤️Shubby✨",
-      "tag": "#88G8C0QJY",
-      "trophies": 5509
-    },
-    {
-      "rank": 137,
-      "name": "yoav king",
-      "tag": "#98UYJGQ2Y",
-      "trophies": 5509
-    },
-    {
-      "rank": 138,
-      "name": "CYT Sumit",
-      "tag": "#Y0GQU9QG",
-      "trophies": 5509
-    },
-    {
-      "rank": 139,
+      "rank": 127,
       "name": "McAngel天使❄️",
       "tag": "#9CQQ9JPPG",
       "trophies": 5508
     },
     {
-      "rank": 140,
-      "name": "jotti",
-      "tag": "#9UGVJVU8",
-      "trophies": 5508
-    },
-    {
-      "rank": 141,
+      "rank": 128,
       "name": "LORD⚜️الساحر",
       "tag": "#L9PU0UUPG",
       "trophies": 5506
     },
     {
-      "rank": 142,
+      "rank": 129,
       "name": "CYB ★ RootRazer",
       "tag": "#2GUGYPRPY",
       "trophies": 5506
     },
     {
-      "rank": 143,
-      "name": "Heat",
-      "tag": "#GJCC90Q9C",
-      "trophies": 5505
-    },
-    {
-      "rank": 144,
+      "rank": 130,
       "name": "這發火球有點帥",
       "tag": "#GRQQY2CR9",
       "trophies": 5505
     },
     {
-      "rank": 145,
-      "name": "Marc",
-      "tag": "#22RJYCUPU",
+      "rank": 131,
+      "name": "抖音部落冲突柚子皮",
+      "tag": "#LJU0QC9JJ",
       "trophies": 5505
     },
     {
-      "rank": 146,
+      "rank": 132,
       "name": "TeRapi⚡️HİS⭕️KA",
       "tag": "#LUP8QV2VQ",
       "trophies": 5505
     },
     {
-      "rank": 147,
-      "name": "AJ",
-      "tag": "#8UY2LULRL",
-      "trophies": 5505
-    },
-    {
-      "rank": 148,
-      "name": "Ren❤️Shubby❤️PG",
-      "tag": "#LJGV8QL0Q",
-      "trophies": 5504
-    },
-    {
-      "rank": 149,
-      "name": "2L4S Kairos",
-      "tag": "#VRU9L0QU",
-      "trophies": 5504
-    },
-    {
-      "rank": 150,
+      "rank": 133,
       "name": "so what?",
       "tag": "#QL8YL989Q",
       "trophies": 5504
     },
     {
-      "rank": 151,
-      "name": "BB •Standby•",
-      "tag": "#LR8PPC2VR",
+      "rank": 134,
+      "name": "Ren❤️Shubby❤️PG",
+      "tag": "#LJGV8QL0Q",
+      "trophies": 5504
+    },
+    {
+      "rank": 135,
+      "name": "Aquiles NTJ",
+      "tag": "#LLC02CULL",
       "trophies": 5503
     },
     {
-      "rank": 152,
-      "name": "Dêmóñs™ Äshù⚔️",
-      "tag": "#9C8RQP8RY",
-      "trophies": 5503
+      "rank": 136,
+      "name": "SSDD™⚡Hazzard",
+      "tag": "#89CJJ8CUU",
+      "trophies": 5501
     },
     {
-      "rank": 153,
+      "rank": 137,
       "name": "berna 2.0",
       "tag": "#LL2GPGY8J",
       "trophies": 5501
     },
     {
-      "rank": 154,
-      "name": "JONATAS",
-      "tag": "#892L2QP0L",
-      "trophies": 5501
-    },
-    {
-      "rank": 155,
+      "rank": 138,
       "name": "Nian",
       "tag": "#PGLLVRJRV",
       "trophies": 5500
     },
     {
-      "rank": 156,
-      "name": "Joker",
-      "tag": "#L0PQRL8RG",
+      "rank": 139,
+      "name": "ENO Ethan",
+      "tag": "#2G9G29LR",
       "trophies": 5499
     },
     {
-      "rank": 157,
+      "rank": 140,
       "name": "AFG ❤️MASOOD",
       "tag": "#PVPPQVG9V",
       "trophies": 5499
     },
     {
-      "rank": 158,
-      "name": "메롱하땃",
-      "tag": "#2PJPJ2QQJ",
-      "trophies": 5498
-    },
-    {
-      "rank": 159,
-      "name": "[✨] Ninj [✨]",
-      "tag": "#YCCLY8CR",
-      "trophies": 5498
-    },
-    {
-      "rank": 160,
+      "rank": 141,
       "name": "Black Night",
       "tag": "#G8J9U8RQ",
       "trophies": 5498
     },
     {
-      "rank": 161,
+      "rank": 142,
+      "name": "메롱하땃",
+      "tag": "#2PJPJ2QQJ",
+      "trophies": 5498
+    },
+    {
+      "rank": 143,
       "name": "DSM♦️MHMad",
       "tag": "#Y9Y82UCGP",
       "trophies": 5497
     },
     {
-      "rank": 162,
+      "rank": 144,
       "name": "hiroya☃",
       "tag": "#99VJ2VPV",
       "trophies": 5497
     },
     {
-      "rank": 163,
-      "name": "PlanB",
-      "tag": "#QPGC9QQ0V",
-      "trophies": 5497
+      "rank": 145,
+      "name": "∆leX",
+      "tag": "#P9RPY9PY",
+      "trophies": 5496
     },
     {
-      "rank": 164,
-      "name": "CE Name",
-      "tag": "#9LJ8UGC9L",
-      "trophies": 5495
-    },
-    {
-      "rank": 165,
-      "name": "Skm.o9",
-      "tag": "#9QJGYY08J",
+      "rank": 146,
+      "name": "Name",
+      "tag": "#Q9V9LLLQP",
       "trophies": 5494
     },
     {
-      "rank": 166,
-      "name": "Tompel",
-      "tag": "#PRLR0JCCR",
-      "trophies": 5494
-    },
-    {
-      "rank": 167,
-      "name": "IM KİNG RAGNAR♦",
-      "tag": "#PU28YLQPJ",
-      "trophies": 5494
-    },
-    {
-      "rank": 168,
+      "rank": 147,
       "name": "VV NobaEnergy",
       "tag": "#YJ9J0UQCG",
       "trophies": 5494
     },
     {
-      "rank": 169,
-      "name": "burning candle",
-      "tag": "#LRGUCJLJG",
-      "trophies": 5493
-    },
-    {
-      "rank": 170,
-      "name": "CB7 Shiaki",
-      "tag": "#92GYU0Q8V",
+      "rank": 148,
+      "name": "Ichsanantu",
+      "tag": "#QU9VCGYY",
       "trophies": 5492
     },
     {
-      "rank": 171,
-      "name": "STRONG ⚡ MAD",
-      "tag": "#9CLL2GV8V",
-      "trophies": 5491
-    },
-    {
-      "rank": 172,
-      "name": "2 3 99 殉教者だから",
-      "tag": "#282892JJP",
-      "trophies": 5491
-    },
-    {
-      "rank": 173,
-      "name": "TeRapi⚡️₣ⱤɆĐⱤł₦",
-      "tag": "#8UCURQ928",
-      "trophies": 5490
-    },
-    {
-      "rank": 174,
+      "rank": 149,
       "name": "CE DARK ON TOP",
       "tag": "#YY0820QJ",
       "trophies": 5490
     },
     {
-      "rank": 175,
-      "name": "SnowBBcreaM",
-      "tag": "#R0UG2LLP",
-      "trophies": 5490
-    },
-    {
-      "rank": 176,
+      "rank": 150,
       "name": "nJEeps",
       "tag": "#Y9CULQ9",
       "trophies": 5490
     },
     {
-      "rank": 177,
-      "name": "-QTR-",
-      "tag": "#LLU09Y2UV",
+      "rank": 151,
+      "name": "TeRapi⚡️₣ⱤɆĐⱤł₦",
+      "tag": "#8UCURQ928",
       "trophies": 5490
     },
     {
-      "rank": 178,
-      "name": "KenTan",
-      "tag": "#CUC00LL0",
-      "trophies": 5490
-    },
-    {
-      "rank": 179,
+      "rank": 152,
       "name": "江上✨浪漫寄予诗",
       "tag": "#QVJCL9CCR",
       "trophies": 5489
     },
     {
-      "rank": 180,
-      "name": "Celestia❤️Vow",
-      "tag": "#P8GQPQLL0",
-      "trophies": 5489
-    },
-    {
-      "rank": 181,
+      "rank": 153,
       "name": "J@§U€©®",
       "tag": "#Y8QPC2PJU",
       "trophies": 5488
     },
     {
-      "rank": 182,
+      "rank": 154,
       "name": "GG",
       "tag": "#80RLVLPCG",
       "trophies": 5488
     },
     {
-      "rank": 183,
-      "name": "DSM♦️HAK",
-      "tag": "#PYU9CP8Y",
-      "trophies": 5486
+      "rank": 155,
+      "name": "Nian",
+      "tag": "#20R8QCGCP",
+      "trophies": 5487
     },
     {
-      "rank": 184,
+      "rank": 156,
       "name": "小欣",
       "tag": "#Q9J28CP0V",
       "trophies": 5486
     },
     {
-      "rank": 185,
+      "rank": 157,
+      "name": "DSM♦️HAK",
+      "tag": "#PYU9CP8Y",
+      "trophies": 5486
+    },
+    {
+      "rank": 158,
+      "name": "Tigraz",
+      "tag": "#QP9CUVGRC",
+      "trophies": 5485
+    },
+    {
+      "rank": 159,
       "name": "『E3』‏NâwâisêH .",
       "tag": "#YYC09JRCU",
       "trophies": 5485
     },
     {
-      "rank": 186,
+      "rank": 160,
       "name": "AppleJuice",
       "tag": "#YCL909RL0",
       "trophies": 5484
     },
     {
-      "rank": 187,
-      "name": "VicToRiouX",
-      "tag": "#P2P0QR89P",
+      "rank": 161,
+      "name": "Alex",
+      "tag": "#98CCG9RLU",
+      "trophies": 5484
+    },
+    {
+      "rank": 162,
+      "name": "경.KULTIGIN",
+      "tag": "#YJLQUJGYC",
+      "trophies": 5483
+    },
+    {
+      "rank": 163,
+      "name": "Beige",
+      "tag": "#PGLYLU82",
       "trophies": 5482
     },
     {
-      "rank": 188,
-      "name": "eadan",
-      "tag": "#RL9LJLPV",
+      "rank": 164,
+      "name": "GOD’S⚡️Gucci",
+      "tag": "#2RYR22UJ8",
       "trophies": 5482
     },
     {
-      "rank": 189,
+      "rank": 165,
+      "name": "Vô Tình❄️MAD",
+      "tag": "#YRLLR0L9",
+      "trophies": 5481
+    },
+    {
+      "rank": 166,
+      "name": "jotti",
+      "tag": "#9UGVJVU8",
+      "trophies": 5481
+    },
+    {
+      "rank": 167,
       "name": "夜BigKD",
       "tag": "#L29GCGQ",
       "trophies": 5481
     },
     {
-      "rank": 190,
-      "name": "STRN PJ",
-      "tag": "#9RGLCULUG",
-      "trophies": 5479
-    },
-    {
-      "rank": 191,
-      "name": "江上✨ 今生迷弟版钒err噻",
-      "tag": "#2P80Q9CRL",
-      "trophies": 5479
-    },
-    {
-      "rank": 192,
-      "name": "Black_Panther!*",
-      "tag": "#820JPL0PR",
-      "trophies": 5479
-    },
-    {
-      "rank": 193,
-      "name": "MQ❤️The Boss",
-      "tag": "#20JPV9JUJ",
-      "trophies": 5479
-    },
-    {
-      "rank": 194,
+      "rank": 168,
       "name": "kbb",
       "tag": "#82LVJCP2U",
       "trophies": 5479
     },
     {
-      "rank": 195,
-      "name": "24✨",
-      "tag": "#2QV8PRLQV",
-      "trophies": 5478
+      "rank": 169,
+      "name": "CYT Sumit",
+      "tag": "#Y0GQU9QG",
+      "trophies": 5479
     },
     {
-      "rank": 196,
-      "name": "ClashWithWolfi",
-      "tag": "#YPUCRG0YL",
-      "trophies": 5478
+      "rank": 170,
+      "name": "江上✨ 今生迷弟版钒err噻",
+      "tag": "#2P80Q9CRL",
+      "trophies": 5479
     },
     {
-      "rank": 197,
+      "rank": 171,
+      "name": "Huệ Tánh",
+      "tag": "#QV9QCQ92",
+      "trophies": 5479
+    },
+    {
+      "rank": 172,
       "name": "yzy16417",
       "tag": "#QQ9JJCYUG",
       "trophies": 5478
     },
     {
-      "rank": 198,
+      "rank": 173,
+      "name": "✨Ren❤️Shubby✨",
+      "tag": "#88G8C0QJY",
+      "trophies": 5478
+    },
+    {
+      "rank": 174,
+      "name": "ClashWithWolfi",
+      "tag": "#YPUCRG0YL",
+      "trophies": 5478
+    },
+    {
+      "rank": 175,
+      "name": "24✨",
+      "tag": "#2QV8PRLQV",
+      "trophies": 5478
+    },
+    {
+      "rank": 176,
       "name": "FS_Onigiri",
       "tag": "#LJ28UCGQ9",
       "trophies": 5478
     },
     {
-      "rank": 199,
-      "name": "TheeBenjii",
-      "tag": "#G8YVJL0VC",
+      "rank": 177,
+      "name": "柒 • M.MESSI 10✨",
+      "tag": "#2JPJ0P0UL",
       "trophies": 5477
     },
     {
+      "rank": 178,
+      "name": "太极☯️银狼",
+      "tag": "#GJQ92JQ80",
+      "trophies": 5476
+    },
+    {
+      "rank": 179,
+      "name": "Няшный Сквизз",
+      "tag": "#PYPQ90RCY",
+      "trophies": 5475
+    },
+    {
+      "rank": 180,
+      "name": "小G啄米",
+      "tag": "#80RL02V9P",
+      "trophies": 5475
+    },
+    {
+      "rank": 181,
+      "name": "محمد",
+      "tag": "#22CYQLJYY",
+      "trophies": 5473
+    },
+    {
+      "rank": 182,
+      "name": "៚L.1.P៚ Leap",
+      "tag": "#88LCQCL8V",
+      "trophies": 5472
+    },
+    {
+      "rank": 183,
+      "name": "thegreatfotini",
+      "tag": "#22C2VGPQ0",
+      "trophies": 5470
+    },
+    {
+      "rank": 184,
+      "name": "SA: ToM LuFc",
+      "tag": "#J82JRGG0",
+      "trophies": 5470
+    },
+    {
+      "rank": 185,
+      "name": "CNF zLSirchx",
+      "tag": "#2LGV9G8P",
+      "trophies": 5470
+    },
+    {
+      "rank": 186,
+      "name": "《Ravshan》",
+      "tag": "#C2CYQJVL",
+      "trophies": 5470
+    },
+    {
+      "rank": 187,
+      "name": "\\~JoJo~/",
+      "tag": "#C9LCG8J2",
+      "trophies": 5469
+    },
+    {
+      "rank": 188,
+      "name": "GAKU♣️Rula",
+      "tag": "#2QQVPPLUV",
+      "trophies": 5469
+    },
+    {
+      "rank": 189,
+      "name": "Burinho",
+      "tag": "#9UQRVC0VP",
+      "trophies": 5469
+    },
+    {
+      "rank": 190,
+      "name": "Robinhood",
+      "tag": "#28P8UQ99P",
+      "trophies": 5469
+    },
+    {
+      "rank": 191,
+      "name": "yoav king",
+      "tag": "#98UYJGQ2Y",
+      "trophies": 5469
+    },
+    {
+      "rank": 192,
+      "name": "៚L.5.P៚ Leap",
+      "tag": "#8CJ28CC8",
+      "trophies": 5469
+    },
+    {
+      "rank": 193,
+      "name": "IM KİNG RAGNAR♦",
+      "tag": "#PU28YLQPJ",
+      "trophies": 5468
+    },
+    {
+      "rank": 194,
+      "name": "SYD❤️MAD",
+      "tag": "#2RGLGLURP",
+      "trophies": 5468
+    },
+    {
+      "rank": 195,
+      "name": "[✨] Ninj [✨]",
+      "tag": "#YCCLY8CR",
+      "trophies": 5466
+    },
+    {
+      "rank": 196,
+      "name": "CE Name",
+      "tag": "#9LJ8UGC9L",
+      "trophies": 5465
+    },
+    {
+      "rank": 197,
+      "name": "AJ",
+      "tag": "#8UY2LULRL",
+      "trophies": 5465
+    },
+    {
+      "rank": 198,
+      "name": "『E3』 Milanisco",
+      "tag": "#Q2008QGP",
+      "trophies": 5465
+    },
+    {
+      "rank": 199,
+      "name": "Marc",
+      "tag": "#22RJYCUPU",
+      "trophies": 5465
+    },
+    {
       "rank": 200,
-      "name": "ATC✰❄✰H A S A N",
-      "tag": "#9VVPVUG0",
-      "trophies": 5477
+      "name": "柒 • Gamerru",
+      "tag": "#PPCUJ0JVR",
+      "trophies": 5465
     }
   ],
   "reset_top200": [
     {
       "rank": 1,
-      "trophies": 6450
+      "trophies": 6482
     },
     {
       "rank": 2,
-      "trophies": 6414
+      "trophies": 6466
     },
     {
       "rank": 3,
-      "trophies": 6383
+      "trophies": 6419
     },
     {
       "rank": 4,
-      "trophies": 6295
+      "trophies": 6353
     },
     {
       "rank": 5,
-      "trophies": 6266
+      "trophies": 6313
     },
     {
       "rank": 6,
-      "trophies": 6254
-    },
-    {
-      "rank": 7,
-      "trophies": 6243
-    },
-    {
-      "rank": 8,
-      "trophies": 6168
-    },
-    {
-      "rank": 9,
-      "trophies": 6136
-    },
-    {
-      "rank": 10,
-      "trophies": 6072
-    },
-    {
-      "rank": 11,
-      "trophies": 6038
-    },
-    {
-      "rank": 12,
-      "trophies": 6032
-    },
-    {
-      "rank": 13,
-      "trophies": 5893
-    },
-    {
-      "rank": 14,
-      "trophies": 5888
-    },
-    {
-      "rank": 15,
-      "trophies": 5866
-    },
-    {
-      "rank": 16,
-      "trophies": 5850
-    },
-    {
-      "rank": 17,
-      "trophies": 5813
-    },
-    {
-      "rank": 18,
-      "trophies": 5810
-    },
-    {
-      "rank": 19,
-      "trophies": 5809
-    },
-    {
-      "rank": 20,
-      "trophies": 5794
-    },
-    {
-      "rank": 21,
-      "trophies": 5789
-    },
-    {
-      "rank": 22,
-      "trophies": 5788
-    },
-    {
-      "rank": 23,
-      "trophies": 5782
-    },
-    {
-      "rank": 24,
-      "trophies": 5780
-    },
-    {
-      "rank": 25,
-      "trophies": 5773
-    },
-    {
-      "rank": 26,
-      "trophies": 5751
-    },
-    {
-      "rank": 27,
-      "trophies": 5746
-    },
-    {
-      "rank": 28,
-      "trophies": 5736
-    },
-    {
-      "rank": 29,
-      "trophies": 5735
-    },
-    {
-      "rank": 30,
-      "trophies": 5728
-    },
-    {
-      "rank": 31,
-      "trophies": 5727
-    },
-    {
-      "rank": 32,
-      "trophies": 5717
-    },
-    {
-      "rank": 33,
-      "trophies": 5715
-    },
-    {
-      "rank": 34,
-      "trophies": 5705
-    },
-    {
-      "rank": 35,
-      "trophies": 5704
-    },
-    {
-      "rank": 36,
-      "trophies": 5703
-    },
-    {
-      "rank": 37,
-      "trophies": 5702
-    },
-    {
-      "rank": 38,
-      "trophies": 5702
-    },
-    {
-      "rank": 39,
-      "trophies": 5698
-    },
-    {
-      "rank": 40,
-      "trophies": 5698
-    },
-    {
-      "rank": 41,
-      "trophies": 5696
-    },
-    {
-      "rank": 42,
-      "trophies": 5683
-    },
-    {
-      "rank": 43,
-      "trophies": 5683
-    },
-    {
-      "rank": 44,
-      "trophies": 5675
-    },
-    {
-      "rank": 45,
-      "trophies": 5669
-    },
-    {
-      "rank": 46,
-      "trophies": 5669
-    },
-    {
-      "rank": 47,
-      "trophies": 5664
-    },
-    {
-      "rank": 48,
-      "trophies": 5661
-    },
-    {
-      "rank": 49,
-      "trophies": 5659
-    },
-    {
-      "rank": 50,
-      "trophies": 5658
-    },
-    {
-      "rank": 51,
-      "trophies": 5656
-    },
-    {
-      "rank": 52,
-      "trophies": 5656
-    },
-    {
-      "rank": 53,
-      "trophies": 5656
-    },
-    {
-      "rank": 54,
-      "trophies": 5651
-    },
-    {
-      "rank": 55,
-      "trophies": 5650
-    },
-    {
-      "rank": 56,
-      "trophies": 5644
-    },
-    {
-      "rank": 57,
-      "trophies": 5642
-    },
-    {
-      "rank": 58,
-      "trophies": 5633
-    },
-    {
-      "rank": 59,
-      "trophies": 5631
-    },
-    {
-      "rank": 60,
-      "trophies": 5631
-    },
-    {
-      "rank": 61,
-      "trophies": 5629
-    },
-    {
-      "rank": 62,
-      "trophies": 5628
-    },
-    {
-      "rank": 63,
-      "trophies": 5628
-    },
-    {
-      "rank": 64,
-      "trophies": 5624
-    },
-    {
-      "rank": 65,
-      "trophies": 5622
-    },
-    {
-      "rank": 66,
-      "trophies": 5621
-    },
-    {
-      "rank": 67,
-      "trophies": 5619
-    },
-    {
-      "rank": 68,
-      "trophies": 5619
-    },
-    {
-      "rank": 69,
-      "trophies": 5615
-    },
-    {
-      "rank": 70,
-      "trophies": 5614
-    },
-    {
-      "rank": 71,
-      "trophies": 5614
-    },
-    {
-      "rank": 72,
-      "trophies": 5613
-    },
-    {
-      "rank": 73,
-      "trophies": 5613
-    },
-    {
-      "rank": 74,
-      "trophies": 5609
-    },
-    {
-      "rank": 75,
-      "trophies": 5606
-    },
-    {
-      "rank": 76,
-      "trophies": 5606
-    },
-    {
-      "rank": 77,
-      "trophies": 5605
-    },
-    {
-      "rank": 78,
-      "trophies": 5602
-    },
-    {
-      "rank": 79,
-      "trophies": 5601
-    },
-    {
-      "rank": 80,
-      "trophies": 5601
-    },
-    {
-      "rank": 81,
-      "trophies": 5594
-    },
-    {
-      "rank": 82,
-      "trophies": 5593
-    },
-    {
-      "rank": 83,
-      "trophies": 5589
-    },
-    {
-      "rank": 84,
-      "trophies": 5588
-    },
-    {
-      "rank": 85,
-      "trophies": 5586
-    },
-    {
-      "rank": 86,
-      "trophies": 5585
-    },
-    {
-      "rank": 87,
-      "trophies": 5579
-    },
-    {
-      "rank": 88,
-      "trophies": 5575
-    },
-    {
-      "rank": 89,
-      "trophies": 5572
-    },
-    {
-      "rank": 90,
-      "trophies": 5569
-    },
-    {
-      "rank": 91,
-      "trophies": 5568
-    },
-    {
-      "rank": 92,
-      "trophies": 5564
-    },
-    {
-      "rank": 93,
-      "trophies": 5564
-    },
-    {
-      "rank": 94,
-      "trophies": 5562
-    },
-    {
-      "rank": 95,
-      "trophies": 5561
-    },
-    {
-      "rank": 96,
-      "trophies": 5553
-    },
-    {
-      "rank": 97,
-      "trophies": 5551
-    },
-    {
-      "rank": 98,
-      "trophies": 5549
-    },
-    {
-      "rank": 99,
-      "trophies": 5548
-    },
-    {
-      "rank": 100,
-      "trophies": 5548
-    },
-    {
-      "rank": 101,
-      "trophies": 5547
-    },
-    {
-      "rank": 102,
-      "trophies": 5544
-    },
-    {
-      "rank": 103,
-      "trophies": 5543
-    },
-    {
-      "rank": 104,
-      "trophies": 5541
-    },
-    {
-      "rank": 105,
-      "trophies": 5540
-    },
-    {
-      "rank": 106,
-      "trophies": 5538
-    },
-    {
-      "rank": 107,
-      "trophies": 5534
-    },
-    {
-      "rank": 108,
-      "trophies": 5530
-    },
-    {
-      "rank": 109,
-      "trophies": 5530
-    },
-    {
-      "rank": 110,
-      "trophies": 5526
-    },
-    {
-      "rank": 111,
-      "trophies": 5526
-    },
-    {
-      "rank": 112,
-      "trophies": 5525
-    },
-    {
-      "rank": 113,
-      "trophies": 5521
-    },
-    {
-      "rank": 114,
-      "trophies": 5520
-    },
-    {
-      "rank": 115,
-      "trophies": 5519
-    },
-    {
-      "rank": 116,
-      "trophies": 5517
-    },
-    {
-      "rank": 117,
-      "trophies": 5515
-    },
-    {
-      "rank": 118,
-      "trophies": 5515
-    },
-    {
-      "rank": 119,
-      "trophies": 5514
-    },
-    {
-      "rank": 120,
-      "trophies": 5509
-    },
-    {
-      "rank": 121,
-      "trophies": 5506
-    },
-    {
-      "rank": 122,
-      "trophies": 5505
-    },
-    {
-      "rank": 123,
-      "trophies": 5505
-    },
-    {
-      "rank": 124,
-      "trophies": 5505
-    },
-    {
-      "rank": 125,
-      "trophies": 5504
-    },
-    {
-      "rank": 126,
-      "trophies": 5504
-    },
-    {
-      "rank": 127,
-      "trophies": 5503
-    },
-    {
-      "rank": 128,
-      "trophies": 5503
-    },
-    {
-      "rank": 129,
-      "trophies": 5502
-    },
-    {
-      "rank": 130,
-      "trophies": 5502
-    },
-    {
-      "rank": 131,
-      "trophies": 5502
-    },
-    {
-      "rank": 132,
-      "trophies": 5501
-    },
-    {
-      "rank": 133,
-      "trophies": 5497
-    },
-    {
-      "rank": 134,
-      "trophies": 5496
-    },
-    {
-      "rank": 135,
-      "trophies": 5495
-    },
-    {
-      "rank": 136,
-      "trophies": 5495
-    },
-    {
-      "rank": 137,
-      "trophies": 5494
-    },
-    {
-      "rank": 138,
-      "trophies": 5492
-    },
-    {
-      "rank": 139,
-      "trophies": 5491
-    },
-    {
-      "rank": 140,
-      "trophies": 5491
-    },
-    {
-      "rank": 141,
-      "trophies": 5491
-    },
-    {
-      "rank": 142,
-      "trophies": 5490
-    },
-    {
-      "rank": 143,
-      "trophies": 5488
-    },
-    {
-      "rank": 144,
-      "trophies": 5488
-    },
-    {
-      "rank": 145,
-      "trophies": 5487
-    },
-    {
-      "rank": 146,
-      "trophies": 5487
-    },
-    {
-      "rank": 147,
-      "trophies": 5486
-    },
-    {
-      "rank": 148,
-      "trophies": 5486
-    },
-    {
-      "rank": 149,
-      "trophies": 5486
-    },
-    {
-      "rank": 150,
-      "trophies": 5486
-    },
-    {
-      "rank": 151,
-      "trophies": 5485
-    },
-    {
-      "rank": 152,
-      "trophies": 5485
-    },
-    {
-      "rank": 153,
-      "trophies": 5484
-    },
-    {
-      "rank": 154,
-      "trophies": 5484
-    },
-    {
-      "rank": 155,
-      "trophies": 5483
-    },
-    {
-      "rank": 156,
-      "trophies": 5483
-    },
-    {
-      "rank": 157,
-      "trophies": 5481
-    },
-    {
-      "rank": 158,
-      "trophies": 5480
-    },
-    {
-      "rank": 159,
-      "trophies": 5480
-    },
-    {
-      "rank": 160,
-      "trophies": 5479
-    },
-    {
-      "rank": 161,
-      "trophies": 5479
-    },
-    {
-      "rank": 162,
-      "trophies": 5478
-    },
-    {
-      "rank": 163,
-      "trophies": 5478
-    },
-    {
-      "rank": 164,
-      "trophies": 5477
-    },
-    {
-      "rank": 165,
-      "trophies": 5477
-    },
-    {
-      "rank": 166,
-      "trophies": 5476
-    },
-    {
-      "rank": 167,
-      "trophies": 5476
-    },
-    {
-      "rank": 168,
-      "trophies": 5475
-    },
-    {
-      "rank": 169,
-      "trophies": 5470
-    },
-    {
-      "rank": 170,
-      "trophies": 5470
-    },
-    {
-      "rank": 171,
-      "trophies": 5470
-    },
-    {
-      "rank": 172,
-      "trophies": 5470
-    },
-    {
-      "rank": 173,
-      "trophies": 5470
-    },
-    {
-      "rank": 174,
-      "trophies": 5469
-    },
-    {
-      "rank": 175,
-      "trophies": 5468
-    },
-    {
-      "rank": 176,
-      "trophies": 5466
-    },
-    {
-      "rank": 177,
-      "trophies": 5465
-    },
-    {
-      "rank": 178,
-      "trophies": 5465
-    },
-    {
-      "rank": 179,
-      "trophies": 5465
-    },
-    {
-      "rank": 180,
-      "trophies": 5463
-    },
-    {
-      "rank": 181,
-      "trophies": 5463
-    },
-    {
-      "rank": 182,
-      "trophies": 5461
-    },
-    {
-      "rank": 183,
-      "trophies": 5461
-    },
-    {
-      "rank": 184,
-      "trophies": 5461
-    },
-    {
-      "rank": 185,
-      "trophies": 5461
-    },
-    {
-      "rank": 186,
-      "trophies": 5460
-    },
-    {
-      "rank": 187,
-      "trophies": 5460
-    },
-    {
-      "rank": 188,
-      "trophies": 5460
-    },
-    {
-      "rank": 189,
-      "trophies": 5460
-    },
-    {
-      "rank": 190,
-      "trophies": 5460
-    },
-    {
-      "rank": 191,
-      "trophies": 5459
-    },
-    {
-      "rank": 192,
-      "trophies": 5459
-    },
-    {
-      "rank": 193,
-      "trophies": 5458
-    },
-    {
-      "rank": 194,
-      "trophies": 5458
-    },
-    {
-      "rank": 195,
-      "trophies": 5458
-    },
-    {
-      "rank": 196,
-      "trophies": 5457
-    },
-    {
-      "rank": 197,
-      "trophies": 5457
-    },
-    {
-      "rank": 198,
-      "trophies": 5456
-    },
-    {
-      "rank": 199,
-      "trophies": 5456
-    },
-    {
-      "rank": 200,
-      "trophies": 5456
-    }
-  ],
-  "pred_top200": [
-    {
-      "rank": 1,
-      "trophies": 6485
-    },
-    {
-      "rank": 2,
-      "trophies": 6477
-    },
-    {
-      "rank": 3,
-      "trophies": 6431
-    },
-    {
-      "rank": 4,
-      "trophies": 6323
-    },
-    {
-      "rank": 5,
-      "trophies": 6289
-    },
-    {
-      "rank": 6,
-      "trophies": 6297
-    },
-    {
-      "rank": 7,
       "trophies": 6293
     },
     {
+      "rank": 7,
+      "trophies": 6282
+    },
+    {
       "rank": 8,
-      "trophies": 6209
+      "trophies": 6178
     },
     {
       "rank": 9,
-      "trophies": 6169
+      "trophies": 6146
     },
     {
       "rank": 10,
-      "trophies": 6105
-    },
-    {
-      "rank": 11,
       "trophies": 6073
     },
     {
+      "rank": 11,
+      "trophies": 6069
+    },
+    {
       "rank": 12,
-      "trophies": 6060
+      "trophies": 6057
     },
     {
       "rank": 13,
-      "trophies": 5910
+      "trophies": 5912
     },
     {
       "rank": 14,
@@ -2227,323 +1425,323 @@
     },
     {
       "rank": 15,
-      "trophies": 5882
+      "trophies": 5894
     },
     {
       "rank": 16,
-      "trophies": 5868
+      "trophies": 5846
     },
     {
       "rank": 17,
-      "trophies": 5827
+      "trophies": 5845
     },
     {
       "rank": 18,
-      "trophies": 5828
+      "trophies": 5826
     },
     {
       "rank": 19,
-      "trophies": 5827
+      "trophies": 5805
     },
     {
       "rank": 20,
-      "trophies": 5808
-    },
-    {
-      "rank": 21,
       "trophies": 5802
     },
     {
+      "rank": 21,
+      "trophies": 5799
+    },
+    {
       "rank": 22,
-      "trophies": 5800
+      "trophies": 5799
     },
     {
       "rank": 23,
-      "trophies": 5794
-    },
-    {
-      "rank": 24,
-      "trophies": 5797
-    },
-    {
-      "rank": 25,
       "trophies": 5792
     },
     {
+      "rank": 24,
+      "trophies": 5791
+    },
+    {
+      "rank": 25,
+      "trophies": 5781
+    },
+    {
       "rank": 26,
-      "trophies": 5760
+      "trophies": 5774
     },
     {
       "rank": 27,
-      "trophies": 5753
+      "trophies": 5768
     },
     {
       "rank": 28,
-      "trophies": 5743
+      "trophies": 5760
     },
     {
       "rank": 29,
-      "trophies": 5752
+      "trophies": 5757
     },
     {
       "rank": 30,
-      "trophies": 5742
+      "trophies": 5754
     },
     {
       "rank": 31,
-      "trophies": 5741
+      "trophies": 5752
     },
     {
       "rank": 32,
-      "trophies": 5731
+      "trophies": 5748
     },
     {
       "rank": 33,
-      "trophies": 5731
+      "trophies": 5739
     },
     {
       "rank": 34,
-      "trophies": 5720
+      "trophies": 5736
     },
     {
       "rank": 35,
-      "trophies": 5719
+      "trophies": 5729
     },
     {
       "rank": 36,
-      "trophies": 5718
+      "trophies": 5723
     },
     {
       "rank": 37,
-      "trophies": 5718
+      "trophies": 5709
     },
     {
       "rank": 38,
-      "trophies": 5719
+      "trophies": 5707
     },
     {
       "rank": 39,
-      "trophies": 5717
+      "trophies": 5701
     },
     {
       "rank": 40,
-      "trophies": 5716
+      "trophies": 5700
     },
     {
       "rank": 41,
-      "trophies": 5713
+      "trophies": 5699
     },
     {
       "rank": 42,
-      "trophies": 5701
+      "trophies": 5698
     },
     {
       "rank": 43,
-      "trophies": 5701
+      "trophies": 5698
     },
     {
       "rank": 44,
-      "trophies": 5693
+      "trophies": 5695
     },
     {
       "rank": 45,
-      "trophies": 5686
+      "trophies": 5695
     },
     {
       "rank": 46,
-      "trophies": 5685
+      "trophies": 5694
     },
     {
       "rank": 47,
-      "trophies": 5681
+      "trophies": 5694
     },
     {
       "rank": 48,
-      "trophies": 5678
+      "trophies": 5685
     },
     {
       "rank": 49,
-      "trophies": 5675
+      "trophies": 5684
     },
     {
       "rank": 50,
-      "trophies": 5676
+      "trophies": 5680
     },
     {
       "rank": 51,
-      "trophies": 5674
+      "trophies": 5675
     },
     {
       "rank": 52,
-      "trophies": 5672
+      "trophies": 5671
     },
     {
       "rank": 53,
-      "trophies": 5674
-    },
-    {
-      "rank": 54,
-      "trophies": 5663
-    },
-    {
-      "rank": 55,
       "trophies": 5668
     },
     {
+      "rank": 54,
+      "trophies": 5664
+    },
+    {
+      "rank": 55,
+      "trophies": 5654
+    },
+    {
       "rank": 56,
-      "trophies": 5661
+      "trophies": 5653
     },
     {
       "rank": 57,
-      "trophies": 5656
+      "trophies": 5652
     },
     {
       "rank": 58,
-      "trophies": 5645
+      "trophies": 5642
     },
     {
       "rank": 59,
-      "trophies": 5646
-    },
-    {
-      "rank": 60,
-      "trophies": 5648
-    },
-    {
-      "rank": 61,
-      "trophies": 5644
-    },
-    {
-      "rank": 62,
-      "trophies": 5647
-    },
-    {
-      "rank": 63,
-      "trophies": 5645
-    },
-    {
-      "rank": 64,
-      "trophies": 5641
-    },
-    {
-      "rank": 65,
       "trophies": 5638
     },
     {
-      "rank": 66,
-      "trophies": 5637
-    },
-    {
-      "rank": 67,
-      "trophies": 5634
-    },
-    {
-      "rank": 68,
+      "rank": 60,
       "trophies": 5636
     },
     {
-      "rank": 69,
-      "trophies": 5630
+      "rank": 61,
+      "trophies": 5634
     },
     {
-      "rank": 70,
-      "trophies": 5631
+      "rank": 62,
+      "trophies": 5632
     },
     {
-      "rank": 71,
-      "trophies": 5631
+      "rank": 63,
+      "trophies": 5629
     },
     {
-      "rank": 72,
-      "trophies": 5630
+      "rank": 64,
+      "trophies": 5629
     },
     {
-      "rank": 73,
-      "trophies": 5631
-    },
-    {
-      "rank": 74,
-      "trophies": 5626
-    },
-    {
-      "rank": 75,
+      "rank": 65,
       "trophies": 5622
     },
     {
-      "rank": 76,
-      "trophies": 5626
+      "rank": 66,
+      "trophies": 5622
     },
     {
-      "rank": 77,
+      "rank": 67,
+      "trophies": 5621
+    },
+    {
+      "rank": 68,
       "trophies": 5619
     },
     {
-      "rank": 78,
-      "trophies": 5614
+      "rank": 69,
+      "trophies": 5617
     },
     {
-      "rank": 79,
-      "trophies": 5614
+      "rank": 70,
+      "trophies": 5616
     },
     {
-      "rank": 80,
+      "rank": 71,
+      "trophies": 5615
+    },
+    {
+      "rank": 72,
+      "trophies": 5615
+    },
+    {
+      "rank": 73,
       "trophies": 5613
     },
     {
-      "rank": 81,
-      "trophies": 5606
+      "rank": 74,
+      "trophies": 5612
     },
     {
-      "rank": 82,
+      "rank": 75,
+      "trophies": 5610
+    },
+    {
+      "rank": 76,
+      "trophies": 5610
+    },
+    {
+      "rank": 77,
+      "trophies": 5607
+    },
+    {
+      "rank": 78,
       "trophies": 5604
     },
     {
-      "rank": 83,
-      "trophies": 5600
+      "rank": 79,
+      "trophies": 5603
     },
     {
-      "rank": 84,
+      "rank": 80,
+      "trophies": 5602
+    },
+    {
+      "rank": 81,
+      "trophies": 5602
+    },
+    {
+      "rank": 82,
       "trophies": 5599
     },
     {
+      "rank": 83,
+      "trophies": 5598
+    },
+    {
+      "rank": 84,
+      "trophies": 5594
+    },
+    {
       "rank": 85,
-      "trophies": 5597
+      "trophies": 5593
     },
     {
       "rank": 86,
-      "trophies": 5596
+      "trophies": 5593
     },
     {
       "rank": 87,
-      "trophies": 5590
+      "trophies": 5589
     },
     {
       "rank": 88,
-      "trophies": 5584
+      "trophies": 5581
     },
     {
       "rank": 89,
-      "trophies": 5582
+      "trophies": 5581
     },
     {
       "rank": 90,
-      "trophies": 5578
+      "trophies": 5580
     },
     {
       "rank": 91,
-      "trophies": 5577
+      "trophies": 5575
     },
     {
       "rank": 92,
-      "trophies": 5573
+      "trophies": 5575
     },
     {
       "rank": 93,
-      "trophies": 5574
+      "trophies": 5573
     },
     {
       "rank": 94,
-      "trophies": 5570
+      "trophies": 5572
     },
     {
       "rank": 95,
@@ -2551,199 +1749,199 @@
     },
     {
       "rank": 96,
-      "trophies": 5562
+      "trophies": 5567
     },
     {
       "rank": 97,
-      "trophies": 5562
+      "trophies": 5567
     },
     {
       "rank": 98,
-      "trophies": 5559
+      "trophies": 5563
     },
     {
       "rank": 99,
-      "trophies": 5554
+      "trophies": 5562
     },
     {
       "rank": 100,
-      "trophies": 5555
+      "trophies": 5562
     },
     {
       "rank": 101,
-      "trophies": 5556
+      "trophies": 5561
     },
     {
       "rank": 102,
-      "trophies": 5552
+      "trophies": 5559
     },
     {
       "rank": 103,
-      "trophies": 5553
+      "trophies": 5556
     },
     {
       "rank": 104,
-      "trophies": 5550
+      "trophies": 5553
     },
     {
       "rank": 105,
-      "trophies": 5550
+      "trophies": 5551
     },
     {
       "rank": 106,
-      "trophies": 5548
+      "trophies": 5550
     },
     {
       "rank": 107,
-      "trophies": 5544
+      "trophies": 5550
     },
     {
       "rank": 108,
-      "trophies": 5539
+      "trophies": 5545
     },
     {
       "rank": 109,
-      "trophies": 5540
+      "trophies": 5544
     },
     {
       "rank": 110,
-      "trophies": 5534
-    },
-    {
-      "rank": 111,
       "trophies": 5535
     },
     {
+      "rank": 111,
+      "trophies": 5531
+    },
+    {
       "rank": 112,
-      "trophies": 5534
-    },
-    {
-      "rank": 113,
-      "trophies": 5529
-    },
-    {
-      "rank": 114,
       "trophies": 5528
     },
     {
+      "rank": 113,
+      "trophies": 5525
+    },
+    {
+      "rank": 114,
+      "trophies": 5525
+    },
+    {
       "rank": 115,
-      "trophies": 5527
-    },
-    {
-      "rank": 116,
-      "trophies": 5523
-    },
-    {
-      "rank": 117,
-      "trophies": 5524
-    },
-    {
-      "rank": 118,
-      "trophies": 5523
-    },
-    {
-      "rank": 119,
       "trophies": 5522
     },
     {
+      "rank": 116,
+      "trophies": 5521
+    },
+    {
+      "rank": 117,
+      "trophies": 5520
+    },
+    {
+      "rank": 118,
+      "trophies": 5520
+    },
+    {
+      "rank": 119,
+      "trophies": 5520
+    },
+    {
       "rank": 120,
-      "trophies": 5517
+      "trophies": 5519
     },
     {
       "rank": 121,
-      "trophies": 5515
+      "trophies": 5519
     },
     {
       "rank": 122,
-      "trophies": 5511
+      "trophies": 5518
     },
     {
       "rank": 123,
-      "trophies": 5512
+      "trophies": 5517
     },
     {
       "rank": 124,
-      "trophies": 5512
+      "trophies": 5516
     },
     {
       "rank": 125,
-      "trophies": 5512
+      "trophies": 5516
     },
     {
       "rank": 126,
-      "trophies": 5512
+      "trophies": 5515
     },
     {
       "rank": 127,
-      "trophies": 5511
+      "trophies": 5508
     },
     {
       "rank": 128,
-      "trophies": 5510
-    },
-    {
-      "rank": 129,
-      "trophies": 5511
-    },
-    {
-      "rank": 130,
-      "trophies": 5511
-    },
-    {
-      "rank": 131,
-      "trophies": 5511
-    },
-    {
-      "rank": 132,
-      "trophies": 5510
-    },
-    {
-      "rank": 133,
       "trophies": 5506
     },
     {
-      "rank": 134,
+      "rank": 129,
+      "trophies": 5506
+    },
+    {
+      "rank": 130,
       "trophies": 5505
     },
     {
+      "rank": 131,
+      "trophies": 5505
+    },
+    {
+      "rank": 132,
+      "trophies": 5505
+    },
+    {
+      "rank": 133,
+      "trophies": 5504
+    },
+    {
+      "rank": 134,
+      "trophies": 5504
+    },
+    {
       "rank": 135,
-      "trophies": 5504
-    },
-    {
-      "rank": 136,
-      "trophies": 5504
-    },
-    {
-      "rank": 137,
       "trophies": 5503
     },
     {
-      "rank": 138,
+      "rank": 136,
       "trophies": 5501
+    },
+    {
+      "rank": 137,
+      "trophies": 5501
+    },
+    {
+      "rank": 138,
+      "trophies": 5500
     },
     {
       "rank": 139,
-      "trophies": 5500
+      "trophies": 5499
     },
     {
       "rank": 140,
-      "trophies": 5500
+      "trophies": 5499
     },
     {
       "rank": 141,
-      "trophies": 5501
+      "trophies": 5498
     },
     {
       "rank": 142,
-      "trophies": 5500
+      "trophies": 5498
     },
     {
       "rank": 143,
-      "trophies": 5498
+      "trophies": 5497
     },
     {
       "rank": 144,
-      "trophies": 5498
+      "trophies": 5497
     },
     {
       "rank": 145,
@@ -2751,95 +1949,95 @@
     },
     {
       "rank": 146,
-      "trophies": 5498
+      "trophies": 5494
     },
     {
       "rank": 147,
-      "trophies": 5496
+      "trophies": 5494
     },
     {
       "rank": 148,
-      "trophies": 5497
+      "trophies": 5492
     },
     {
       "rank": 149,
-      "trophies": 5497
+      "trophies": 5490
     },
     {
       "rank": 150,
-      "trophies": 5497
+      "trophies": 5490
     },
     {
       "rank": 151,
-      "trophies": 5495
+      "trophies": 5490
     },
     {
       "rank": 152,
-      "trophies": 5496
+      "trophies": 5489
     },
     {
       "rank": 153,
-      "trophies": 5495
+      "trophies": 5488
     },
     {
       "rank": 154,
-      "trophies": 5495
+      "trophies": 5488
     },
     {
       "rank": 155,
-      "trophies": 5493
-    },
-    {
-      "rank": 156,
-      "trophies": 5493
-    },
-    {
-      "rank": 157,
-      "trophies": 5490
-    },
-    {
-      "rank": 158,
-      "trophies": 5490
-    },
-    {
-      "rank": 159,
-      "trophies": 5490
-    },
-    {
-      "rank": 160,
-      "trophies": 5488
-    },
-    {
-      "rank": 161,
-      "trophies": 5488
-    },
-    {
-      "rank": 162,
       "trophies": 5487
     },
     {
+      "rank": 156,
+      "trophies": 5486
+    },
+    {
+      "rank": 157,
+      "trophies": 5486
+    },
+    {
+      "rank": 158,
+      "trophies": 5485
+    },
+    {
+      "rank": 159,
+      "trophies": 5485
+    },
+    {
+      "rank": 160,
+      "trophies": 5484
+    },
+    {
+      "rank": 161,
+      "trophies": 5484
+    },
+    {
+      "rank": 162,
+      "trophies": 5483
+    },
+    {
       "rank": 163,
-      "trophies": 5488
+      "trophies": 5482
     },
     {
       "rank": 164,
-      "trophies": 5486
+      "trophies": 5482
     },
     {
       "rank": 165,
-      "trophies": 5488
+      "trophies": 5481
     },
     {
       "rank": 166,
-      "trophies": 5486
+      "trophies": 5481
     },
     {
       "rank": 167,
-      "trophies": 5486
+      "trophies": 5481
     },
     {
       "rank": 168,
-      "trophies": 5485
+      "trophies": 5479
     },
     {
       "rank": 169,
@@ -2855,7 +2053,7 @@
     },
     {
       "rank": 172,
-      "trophies": 5479
+      "trophies": 5478
     },
     {
       "rank": 173,
@@ -2863,7 +2061,7 @@
     },
     {
       "rank": 174,
-      "trophies": 5477
+      "trophies": 5478
     },
     {
       "rank": 175,
@@ -2871,31 +2069,31 @@
     },
     {
       "rank": 176,
-      "trophies": 5476
+      "trophies": 5478
     },
     {
       "rank": 177,
-      "trophies": 5475
+      "trophies": 5477
     },
     {
       "rank": 178,
-      "trophies": 5475
+      "trophies": 5476
     },
     {
       "rank": 179,
-      "trophies": 5474
+      "trophies": 5475
     },
     {
       "rank": 180,
-      "trophies": 5472
+      "trophies": 5475
     },
     {
       "rank": 181,
-      "trophies": 5472
+      "trophies": 5473
     },
     {
       "rank": 182,
-      "trophies": 5469
+      "trophies": 5472
     },
     {
       "rank": 183,
@@ -2911,7 +2109,7 @@
     },
     {
       "rank": 186,
-      "trophies": 5469
+      "trophies": 5470
     },
     {
       "rank": 187,
@@ -2931,19 +2129,19 @@
     },
     {
       "rank": 191,
-      "trophies": 5468
+      "trophies": 5469
     },
     {
       "rank": 192,
-      "trophies": 5468
+      "trophies": 5469
     },
     {
       "rank": 193,
-      "trophies": 5467
+      "trophies": 5468
     },
     {
       "rank": 194,
-      "trophies": 5466
+      "trophies": 5468
     },
     {
       "rank": 195,
@@ -2959,15 +2157,817 @@
     },
     {
       "rank": 198,
-      "trophies": 5464
+      "trophies": 5465
     },
     {
       "rank": 199,
-      "trophies": 5464
+      "trophies": 5465
     },
     {
       "rank": 200,
-      "trophies": 5464
+      "trophies": 5465
+    }
+  ],
+  "pred_top200": [
+    {
+      "rank": 1,
+      "trophies": 6514
+    },
+    {
+      "rank": 2,
+      "trophies": 6518
+    },
+    {
+      "rank": 3,
+      "trophies": 6455
+    },
+    {
+      "rank": 4,
+      "trophies": 6388
+    },
+    {
+      "rank": 5,
+      "trophies": 6353
+    },
+    {
+      "rank": 6,
+      "trophies": 6336
+    },
+    {
+      "rank": 7,
+      "trophies": 6332
+    },
+    {
+      "rank": 8,
+      "trophies": 6205
+    },
+    {
+      "rank": 9,
+      "trophies": 6179
+    },
+    {
+      "rank": 10,
+      "trophies": 6089
+    },
+    {
+      "rank": 11,
+      "trophies": 6100
+    },
+    {
+      "rank": 12,
+      "trophies": 6082
+    },
+    {
+      "rank": 13,
+      "trophies": 5929
+    },
+    {
+      "rank": 14,
+      "trophies": 5910
+    },
+    {
+      "rank": 15,
+      "trophies": 5912
+    },
+    {
+      "rank": 16,
+      "trophies": 5858
+    },
+    {
+      "rank": 17,
+      "trophies": 5859
+    },
+    {
+      "rank": 18,
+      "trophies": 5842
+    },
+    {
+      "rank": 19,
+      "trophies": 5810
+    },
+    {
+      "rank": 20,
+      "trophies": 5814
+    },
+    {
+      "rank": 21,
+      "trophies": 5812
+    },
+    {
+      "rank": 22,
+      "trophies": 5811
+    },
+    {
+      "rank": 23,
+      "trophies": 5804
+    },
+    {
+      "rank": 24,
+      "trophies": 5808
+    },
+    {
+      "rank": 25,
+      "trophies": 5793
+    },
+    {
+      "rank": 26,
+      "trophies": 5783
+    },
+    {
+      "rank": 27,
+      "trophies": 5775
+    },
+    {
+      "rank": 28,
+      "trophies": 5767
+    },
+    {
+      "rank": 29,
+      "trophies": 5774
+    },
+    {
+      "rank": 30,
+      "trophies": 5768
+    },
+    {
+      "rank": 31,
+      "trophies": 5769
+    },
+    {
+      "rank": 32,
+      "trophies": 5765
+    },
+    {
+      "rank": 33,
+      "trophies": 5756
+    },
+    {
+      "rank": 34,
+      "trophies": 5751
+    },
+    {
+      "rank": 35,
+      "trophies": 5746
+    },
+    {
+      "rank": 36,
+      "trophies": 5738
+    },
+    {
+      "rank": 37,
+      "trophies": 5724
+    },
+    {
+      "rank": 38,
+      "trophies": 5723
+    },
+    {
+      "rank": 39,
+      "trophies": 5717
+    },
+    {
+      "rank": 40,
+      "trophies": 5718
+    },
+    {
+      "rank": 41,
+      "trophies": 5716
+    },
+    {
+      "rank": 42,
+      "trophies": 5716
+    },
+    {
+      "rank": 43,
+      "trophies": 5716
+    },
+    {
+      "rank": 44,
+      "trophies": 5713
+    },
+    {
+      "rank": 45,
+      "trophies": 5714
+    },
+    {
+      "rank": 46,
+      "trophies": 5710
+    },
+    {
+      "rank": 47,
+      "trophies": 5711
+    },
+    {
+      "rank": 48,
+      "trophies": 5702
+    },
+    {
+      "rank": 49,
+      "trophies": 5700
+    },
+    {
+      "rank": 50,
+      "trophies": 5698
+    },
+    {
+      "rank": 51,
+      "trophies": 5693
+    },
+    {
+      "rank": 52,
+      "trophies": 5686
+    },
+    {
+      "rank": 53,
+      "trophies": 5685
+    },
+    {
+      "rank": 54,
+      "trophies": 5676
+    },
+    {
+      "rank": 55,
+      "trophies": 5672
+    },
+    {
+      "rank": 56,
+      "trophies": 5666
+    },
+    {
+      "rank": 57,
+      "trophies": 5666
+    },
+    {
+      "rank": 58,
+      "trophies": 5652
+    },
+    {
+      "rank": 59,
+      "trophies": 5648
+    },
+    {
+      "rank": 60,
+      "trophies": 5645
+    },
+    {
+      "rank": 61,
+      "trophies": 5648
+    },
+    {
+      "rank": 62,
+      "trophies": 5645
+    },
+    {
+      "rank": 63,
+      "trophies": 5644
+    },
+    {
+      "rank": 64,
+      "trophies": 5643
+    },
+    {
+      "rank": 65,
+      "trophies": 5635
+    },
+    {
+      "rank": 66,
+      "trophies": 5635
+    },
+    {
+      "rank": 67,
+      "trophies": 5630
+    },
+    {
+      "rank": 68,
+      "trophies": 5630
+    },
+    {
+      "rank": 69,
+      "trophies": 5631
+    },
+    {
+      "rank": 70,
+      "trophies": 5632
+    },
+    {
+      "rank": 71,
+      "trophies": 5631
+    },
+    {
+      "rank": 72,
+      "trophies": 5630
+    },
+    {
+      "rank": 73,
+      "trophies": 5629
+    },
+    {
+      "rank": 74,
+      "trophies": 5625
+    },
+    {
+      "rank": 75,
+      "trophies": 5623
+    },
+    {
+      "rank": 76,
+      "trophies": 5619
+    },
+    {
+      "rank": 77,
+      "trophies": 5621
+    },
+    {
+      "rank": 78,
+      "trophies": 5616
+    },
+    {
+      "rank": 79,
+      "trophies": 5616
+    },
+    {
+      "rank": 80,
+      "trophies": 5612
+    },
+    {
+      "rank": 81,
+      "trophies": 5613
+    },
+    {
+      "rank": 82,
+      "trophies": 5610
+    },
+    {
+      "rank": 83,
+      "trophies": 5609
+    },
+    {
+      "rank": 84,
+      "trophies": 5605
+    },
+    {
+      "rank": 85,
+      "trophies": 5603
+    },
+    {
+      "rank": 86,
+      "trophies": 5603
+    },
+    {
+      "rank": 87,
+      "trophies": 5599
+    },
+    {
+      "rank": 88,
+      "trophies": 5590
+    },
+    {
+      "rank": 89,
+      "trophies": 5590
+    },
+    {
+      "rank": 90,
+      "trophies": 5589
+    },
+    {
+      "rank": 91,
+      "trophies": 5584
+    },
+    {
+      "rank": 92,
+      "trophies": 5586
+    },
+    {
+      "rank": 93,
+      "trophies": 5583
+    },
+    {
+      "rank": 94,
+      "trophies": 5582
+    },
+    {
+      "rank": 95,
+      "trophies": 5577
+    },
+    {
+      "rank": 96,
+      "trophies": 5576
+    },
+    {
+      "rank": 97,
+      "trophies": 5579
+    },
+    {
+      "rank": 98,
+      "trophies": 5573
+    },
+    {
+      "rank": 99,
+      "trophies": 5573
+    },
+    {
+      "rank": 100,
+      "trophies": 5570
+    },
+    {
+      "rank": 101,
+      "trophies": 5570
+    },
+    {
+      "rank": 102,
+      "trophies": 5567
+    },
+    {
+      "rank": 103,
+      "trophies": 5566
+    },
+    {
+      "rank": 104,
+      "trophies": 5562
+    },
+    {
+      "rank": 105,
+      "trophies": 5561
+    },
+    {
+      "rank": 106,
+      "trophies": 5560
+    },
+    {
+      "rank": 107,
+      "trophies": 5560
+    },
+    {
+      "rank": 108,
+      "trophies": 5554
+    },
+    {
+      "rank": 109,
+      "trophies": 5554
+    },
+    {
+      "rank": 110,
+      "trophies": 5543
+    },
+    {
+      "rank": 111,
+      "trophies": 5540
+    },
+    {
+      "rank": 112,
+      "trophies": 5537
+    },
+    {
+      "rank": 113,
+      "trophies": 5533
+    },
+    {
+      "rank": 114,
+      "trophies": 5533
+    },
+    {
+      "rank": 115,
+      "trophies": 5530
+    },
+    {
+      "rank": 116,
+      "trophies": 5527
+    },
+    {
+      "rank": 117,
+      "trophies": 5525
+    },
+    {
+      "rank": 118,
+      "trophies": 5528
+    },
+    {
+      "rank": 119,
+      "trophies": 5528
+    },
+    {
+      "rank": 120,
+      "trophies": 5529
+    },
+    {
+      "rank": 121,
+      "trophies": 5528
+    },
+    {
+      "rank": 122,
+      "trophies": 5527
+    },
+    {
+      "rank": 123,
+      "trophies": 5525
+    },
+    {
+      "rank": 124,
+      "trophies": 5525
+    },
+    {
+      "rank": 125,
+      "trophies": 5525
+    },
+    {
+      "rank": 126,
+      "trophies": 5523
+    },
+    {
+      "rank": 127,
+      "trophies": 5515
+    },
+    {
+      "rank": 128,
+      "trophies": 5513
+    },
+    {
+      "rank": 129,
+      "trophies": 5515
+    },
+    {
+      "rank": 130,
+      "trophies": 5514
+    },
+    {
+      "rank": 131,
+      "trophies": 5514
+    },
+    {
+      "rank": 132,
+      "trophies": 5514
+    },
+    {
+      "rank": 133,
+      "trophies": 5513
+    },
+    {
+      "rank": 134,
+      "trophies": 5512
+    },
+    {
+      "rank": 135,
+      "trophies": 5512
+    },
+    {
+      "rank": 136,
+      "trophies": 5510
+    },
+    {
+      "rank": 137,
+      "trophies": 5510
+    },
+    {
+      "rank": 138,
+      "trophies": 5509
+    },
+    {
+      "rank": 139,
+      "trophies": 5508
+    },
+    {
+      "rank": 140,
+      "trophies": 5508
+    },
+    {
+      "rank": 141,
+      "trophies": 5508
+    },
+    {
+      "rank": 142,
+      "trophies": 5508
+    },
+    {
+      "rank": 143,
+      "trophies": 5507
+    },
+    {
+      "rank": 144,
+      "trophies": 5507
+    },
+    {
+      "rank": 145,
+      "trophies": 5505
+    },
+    {
+      "rank": 146,
+      "trophies": 5505
+    },
+    {
+      "rank": 147,
+      "trophies": 5504
+    },
+    {
+      "rank": 148,
+      "trophies": 5503
+    },
+    {
+      "rank": 149,
+      "trophies": 5501
+    },
+    {
+      "rank": 150,
+      "trophies": 5501
+    },
+    {
+      "rank": 151,
+      "trophies": 5500
+    },
+    {
+      "rank": 152,
+      "trophies": 5500
+    },
+    {
+      "rank": 153,
+      "trophies": 5499
+    },
+    {
+      "rank": 154,
+      "trophies": 5499
+    },
+    {
+      "rank": 155,
+      "trophies": 5497
+    },
+    {
+      "rank": 156,
+      "trophies": 5496
+    },
+    {
+      "rank": 157,
+      "trophies": 5495
+    },
+    {
+      "rank": 158,
+      "trophies": 5495
+    },
+    {
+      "rank": 159,
+      "trophies": 5495
+    },
+    {
+      "rank": 160,
+      "trophies": 5493
+    },
+    {
+      "rank": 161,
+      "trophies": 5493
+    },
+    {
+      "rank": 162,
+      "trophies": 5492
+    },
+    {
+      "rank": 163,
+      "trophies": 5492
+    },
+    {
+      "rank": 164,
+      "trophies": 5491
+    },
+    {
+      "rank": 165,
+      "trophies": 5492
+    },
+    {
+      "rank": 166,
+      "trophies": 5491
+    },
+    {
+      "rank": 167,
+      "trophies": 5491
+    },
+    {
+      "rank": 168,
+      "trophies": 5489
+    },
+    {
+      "rank": 169,
+      "trophies": 5488
+    },
+    {
+      "rank": 170,
+      "trophies": 5488
+    },
+    {
+      "rank": 171,
+      "trophies": 5488
+    },
+    {
+      "rank": 172,
+      "trophies": 5487
+    },
+    {
+      "rank": 173,
+      "trophies": 5486
+    },
+    {
+      "rank": 174,
+      "trophies": 5487
+    },
+    {
+      "rank": 175,
+      "trophies": 5488
+    },
+    {
+      "rank": 176,
+      "trophies": 5488
+    },
+    {
+      "rank": 177,
+      "trophies": 5488
+    },
+    {
+      "rank": 178,
+      "trophies": 5486
+    },
+    {
+      "rank": 179,
+      "trophies": 5484
+    },
+    {
+      "rank": 180,
+      "trophies": 5484
+    },
+    {
+      "rank": 181,
+      "trophies": 5482
+    },
+    {
+      "rank": 182,
+      "trophies": 5481
+    },
+    {
+      "rank": 183,
+      "trophies": 5479
+    },
+    {
+      "rank": 184,
+      "trophies": 5479
+    },
+    {
+      "rank": 185,
+      "trophies": 5479
+    },
+    {
+      "rank": 186,
+      "trophies": 5480
+    },
+    {
+      "rank": 187,
+      "trophies": 5478
+    },
+    {
+      "rank": 188,
+      "trophies": 5478
+    },
+    {
+      "rank": 189,
+      "trophies": 5478
+    },
+    {
+      "rank": 190,
+      "trophies": 5478
+    },
+    {
+      "rank": 191,
+      "trophies": 5478
+    },
+    {
+      "rank": 192,
+      "trophies": 5478
+    },
+    {
+      "rank": 193,
+      "trophies": 5477
+    },
+    {
+      "rank": 194,
+      "trophies": 5477
+    },
+    {
+      "rank": 195,
+      "trophies": 5474
+    },
+    {
+      "rank": 196,
+      "trophies": 5473
+    },
+    {
+      "rank": 197,
+      "trophies": 5473
+    },
+    {
+      "rank": 198,
+      "trophies": 5474
+    },
+    {
+      "rank": 199,
+      "trophies": 5474
+    },
+    {
+      "rank": 200,
+      "trophies": 5474
     }
   ]
 }
